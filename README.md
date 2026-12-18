@@ -4,8 +4,11 @@ I'm a software developer with a passion for home automation, energy efficiency, 
 
 ### [qvantum_custom_component](https://github.com/perosb/qvantum_custom_component)
 
-A Home Assistant custom integration for **Qvantum Heat Pumps**. It lets you monitor and control your Qvantum heat pump directly from your smart home dashboard using Modbus or HTTP.
+A Home Assistant custom integration for **Qvantum Heat Pumps**. It lets you monitor and control your Qvantum heat pump directly from your smart home dashboard.
 
+### [qvantum-client](https://github.com/perosb/qvantum-client)
+
+Async Python client for Qvantum heat pumps, with multiple transports used by HA custom component.
 
 ### [power_max_tracker](https://github.com/perosb/power_max_tracker)
 
